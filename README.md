@@ -5,7 +5,7 @@
 ### **AI / ML Engineer & Full-Stack Web Developer**
 Building Generative AI applications, RAG pipelines, and responsive full-stack web apps.
 
-[![Portfolio](https://img.shields.io/badge/codebyzia.vercel.app-0A66C2?style=for-the-badge&logo=vercel&logoColor=white)](https://zia-ai-ml-portfolio.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-codebyzia.vercel.app-0A66C2?style=for-the-badge&logo=vercel&logoColor=white)](https://zia-ai-ml-portfolio.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Zia%20Ur%20Rehman-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zia-ur-rehman-345900326/)
 [![Email](https://img.shields.io/badge/Email-contactmrzia786%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contactmrzia786@gmail.com)
 
